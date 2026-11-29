@@ -64,6 +64,7 @@ Your MCP client lists these automatically on connect (via `tools/list`). Full re
 | `clipform_list_forms` | List forms in your workspace with optional filtering. |
 | `clipform_whoami` | Show the current identity: auth mode (api key, oauth, session, or anonymous), active workspace, and plan limits. |
 | `clipform_get_form` | Retrieve a form's details including all nodes in sequential order and their routing. |
+| `clipform_get_share_code` | Get a form's share link, the code to embed it on a website, and the HTML block to put it in an email. |
 | `clipform_update_form` | Update a form's title, publish status, settings, or tags. |
 | `clipform_delete_form` | Move a form and all its nodes to the trash. |
 | `clipform_get_results` | View response counts, choice/action answer breakdowns, and recent open-text answers for a form. |
