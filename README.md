@@ -91,6 +91,8 @@ Your MCP client lists these automatically on connect (via `tools/list`). Full re
 | `clipform_list_assets` | List available creative assets (sound effects, animations, fonts) for video compositions. |
 | `clipform_check_render` | Check the status of render jobs started by clipform_render_video_template or clipform_render_composition. |
 | `clipform_get_guide` | Retrieve craft knowledge for building a specific form type. |
+| `clipform_search_docs` | Search Clipform's help docs for how a feature works, where to paste a form (WordPress, Webflow, Shopify, email, any website) and how to fix a problem. |
+| `clipform_get_docs_page` | Read one whole Clipform help docs page as markdown. |
 | `clipform_get_workflow` | Retrieve a step-by-step build workflow for creating a specific form type. |
 
 ## Example
