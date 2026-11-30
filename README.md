@@ -78,8 +78,8 @@ Your MCP client lists these automatically on connect (via `tools/list`). Full re
 | `clipform_get_node_media` | Get the media attached to a node, including processing status. |
 | `clipform_delete_node_media` | Remove media from a node by unlinking it; the media asset and its files stay in the workspace library and keep working on any other node or live form that uses them. |
 | `clipform_set_logic` | Set where one or more nodes go next. |
-| `clipform_list_links` | List the workspace's Links: reusable addresses you can repoint at a different form later. |
-| `clipform_set_link` | Create a Link (no link_id; name required) or update one (link_id). |
+| `clipform_list_links` | List the workspace's Links: branded addresses (your custom domain plus a path) you can repoint at a different form later. |
+| `clipform_set_link` | Create a Link (no link_id; name and slug required) or update one (link_id). |
 | `clipform_delete_link` | Delete a Link. |
 | `clipform_log_generation` | Internal audit step run by a form-generation workflow. |
 | `clipform_generate_tts` | Generate narration audio from text with word-level captions for one question in a Clipform form (max 400 characters). |
