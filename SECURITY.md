@@ -15,4 +15,4 @@ Denial of service, social engineering and automated scanner output without a dem
 
 ## Full policy
 
-Safe harbor, scope details and what to expect: https://clipform.io/docs/security/disclosure
+Safe harbor, scope details and what to expect: https://www.clipform.io/docs/security/disclosure/

@@ -55,7 +55,7 @@ Generate an API key in your Clipform dashboard under **Developers > API keys**. 
 
 ## Tools
 
-Your MCP client lists these automatically on connect (via `tools/list`). Full reference - arguments, schemas, and examples - is in the [docs](https://clipform.io/docs/api/mcp).
+Your MCP client lists these automatically on connect (via `tools/list`). Full reference - arguments, schemas, and examples - is in the [docs](https://www.clipform.io/docs/api/mcp/).
 
 | Tool | Description |
 |------|-------------|
@@ -114,6 +114,6 @@ Forms are created with a start node and end screen automatically - you just add 
 ## Links
 
 - [Clipform](https://clipform.io) - Create interactive video forms
-- [Documentation](https://clipform.io/docs/api/mcp) - Full guide with node types and more
+- [Documentation](https://www.clipform.io/docs/api/mcp/) - Full guide with node types and more
 
 > Craft guides (`clipform://guides/*`, `clipform_get_guide`) are fetched from the Clipform API at runtime, so the server needs a reachable `API_URL` and valid `CLIPFORM_API_KEY` to serve them.
