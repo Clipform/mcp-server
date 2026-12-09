@@ -1,7 +1,7 @@
 <!-- GENERATED from README.template.md by scripts/sync-mcp-server-readme.mjs - do not edit directly. -->
 # @clipform/mcp-server
 
-MCP server for [Clipform](https://clipform.io) - build and manage video-style forms from any MCP client (Claude, ChatGPT, Cursor, Windsurf, etc.).
+MCP server for [Clipform](https://clipform.io) - build and manage video-style forms from any MCP client (Claude, ChatGPT, Cursor, Devin Desktop, etc.).
 
 ## Install
 
@@ -27,7 +27,7 @@ Use this for stdio-based MCP clients. Pass your API key to authenticate with you
 claude mcp add clipform -e CLIPFORM_API_KEY=cf_xxx -- npx -y @clipform/mcp-server
 ```
 
-**Claude Desktop / Cursor / Windsurf / OpenClaw** - add to your MCP config:
+**Claude Desktop / Cursor / Devin Desktop / OpenClaw** - add to your MCP config:
 
 ```json
 {
@@ -67,7 +67,7 @@ Your MCP client lists these automatically on connect (via `tools/list`). Full re
 | `clipform_get_share_code` | Get a form's share link, the code to embed it on a website, and the HTML block to put it in an email. |
 | `clipform_update_form` | Update a form's title, publish status, settings, or tags. |
 | `clipform_delete_form` | Move a form and all its nodes to the trash. |
-| `clipform_get_results` | View response counts, choice/action answer breakdowns, and recent open-text answers for a form. |
+| `clipform_get_results` | View response counts, choice answer breakdowns, and recent open-text answers for a form. |
 | `clipform_get_responses` | List a Clipform form's individual responses (submissions) with time filtering - complements clipform_get_results (aggregates). |
 | `clipform_add_node` | Add a new node to an existing form. |
 | `clipform_update_node` | Update one or more existing nodes' text, type, config, or options. |
