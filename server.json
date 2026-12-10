@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Clipform/mcp-server",
   "title": "Clipform",
-  "description": "Interactive video forms that capture authentic responses. Build engaging forms in minutes.",
-  "version": "6.6.0",
+  "description": "Collect video, voice and text answers with forms, quizzes and surveys.",
+  "version": "6.7.0",
   "websiteUrl": "https://www.clipform.io",
   "icons": [
     {
@@ -23,7 +23,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@clipform/mcp-server",
-      "version": "6.6.0",
+      "version": "6.7.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
