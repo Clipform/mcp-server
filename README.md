@@ -11,9 +11,13 @@ There are two ways to connect: **remote** (recommended, uses your Clipform accou
 
 Use this if you have a Clipform account. Forms are created directly in your workspace and your plan tier applies (no 3-node cap on Pro).
 
-**Claude (claude.ai):** Settings → Connectors → Add custom connector → enter `https://mcp.clipform.io`
+**Claude:** Customize → Connectors → find **Clipform** in the directory → Connect. Sign in to Clipform and pick the workspace to use.
 
-**ChatGPT:** Settings → Connectors → Advanced → enable Developer Mode → Create connector → enter `https://mcp.clipform.io` (requires Pro/Team/Enterprise)
+**ChatGPT:** Settings → Apps → search **Clipform** → Connect (labelled Apps, Plugins, or Connectors depending on your version).
+
+**Custom connector (fallback, where the directory isn't available):**
+- Claude: Customize → Connectors → Add custom connector → enter `https://mcp.clipform.io`
+- ChatGPT: Settings → Security and login → Developer mode → create a connector for `https://mcp.clipform.io` (web only; Plus, Pro, Business, Enterprise, Edu)
 
 **Any MCP client with OAuth:** Point it at `https://mcp.clipform.io` - discovery, registration, and auth are handled automatically via OAuth 2.1 + Dynamic Client Registration (RFC 7591).
 

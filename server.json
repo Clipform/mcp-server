@@ -3,7 +3,7 @@
   "name": "io.github.Clipform/mcp-server",
   "title": "Clipform",
   "description": "Collect video, voice and text answers with forms, quizzes and surveys.",
-  "version": "6.7.0",
+  "version": "6.7.1",
   "websiteUrl": "https://www.clipform.io",
   "icons": [
     {
@@ -23,7 +23,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@clipform/mcp-server",
-      "version": "6.7.0",
+      "version": "6.7.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
