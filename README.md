@@ -5,7 +5,7 @@ MCP server for [Clipform](https://clipform.io) - build and manage video-style fo
 
 ## Install
 
-There are two ways to connect: **remote** (recommended, uses your Clipform account) and **local** (anonymous, free-tier limits).
+There are two ways to connect: **remote** (recommended, uses your Clipform account) and **local** (API key).
 
 ### Remote (recommended)
 
@@ -48,7 +48,7 @@ claude mcp add clipform -e CLIPFORM_API_KEY=cf_xxx -- npx -y @clipform/mcp-serve
 }
 ```
 
-Generate an API key in your Clipform dashboard under **Developers > API keys**. The local server always needs one - to try Clipform without an account, connect to `https://mcp.clipform.io` instead (see "How it works").
+Generate an API key in your Clipform dashboard under **Developers > API keys**. The local server always needs one; the remote server at `https://mcp.clipform.io` signs you in with your Clipform account instead (see "How it works").
 
 ### Environment variables
 
@@ -109,9 +109,9 @@ Your MCP client lists these automatically on connect (via `tools/list`). Full re
 
 **Local with API key:** The `CLIPFORM_API_KEY` is sent as a standard `Authorization: Bearer` header. Forms are created directly in the key's workspace with your plan tier limits.
 
-**Remote anonymous (no sign-in):** Connecting to `https://mcp.clipform.io` without signing in builds into a temporary account of the session's own. The form goes live at creation (after a content check), takes up to 3 responses and goes offline after 7 days unless you sign up; steps that need an account (payments, uploads, downloads, booking, outside links) are switched off until you sign up. Build results include a one-time sign-up link that moves the form into your new account (on the first form, periodically after, and at the form limit), or say "sign in" if you already have an account. A claimed form with those steps arrives as a draft - publish it to switch them on. While unclaimed, the form UUID is the credential to edit it; free-plan limits apply. The local stdio server always needs `CLIPFORM_API_KEY`.
+**Sign in on first use:** You can connect to `https://mcp.clipform.io` without signing in and browse the tools. The first time the assistant calls a tool that builds or changes something, Clipform asks you to sign in or sign up (Claude and ChatGPT show their own sign-in prompt; other clients get a message saying sign-in is needed). After signing in, ask again. Nothing is created or published without an account. The local stdio server always needs `CLIPFORM_API_KEY`.
 
-These tools need a signed-in Clipform account (OAuth, or an API key): `clipform_list_forms`, `clipform_whoami`, `clipform_get_results`, `clipform_get_responses`, `clipform_delete_form`. An anonymous remote session that calls one is asked to sign in instead (for the results tools: "Sign in to see this form's responses"). Everything else, including `clipform_get_guide`, `clipform_get_workflow` and `clipform_list_assets`, works without an account.
+Only the craft guides, build workflows, help docs and creative asset catalog (`clipform_get_guide`, `clipform_get_workflow`, `clipform_search_docs`, `clipform_get_docs_page`, `clipform_list_assets`) work without an account. Every other tool needs a signed-in Clipform account (OAuth, or an API key).
 
 Forms are created with a start node and end screen automatically - you just add the nodes in between.
 
