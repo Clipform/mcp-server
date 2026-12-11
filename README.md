@@ -27,7 +27,7 @@ Clipform builds the form, quiz or survey for you, gives you a link to share, and
 
 ## Try asking
 
-- "Get video testimonials from my customers and send me the best ones"
+- "Collect video testimonials from my happy customers"
 - "Let my podcast listeners leave me voice messages"
 - "Build a quiz that qualifies leads for my coaching business"
 - "Screen candidates for my sales role with three one-way video questions"
