@@ -1,7 +1,9 @@
 <!-- GENERATED from README.template.md by scripts/sync-mcp-server-readme.mjs - do not edit directly. -->
 # @clipform/mcp-server
 
-MCP server for [Clipform](https://clipform.io) - build and manage video-style forms from any MCP client (Claude, ChatGPT, Cursor, Devin Desktop, etc.).
+Official MCP server for [Clipform](https://clipform.io): create video forms, quizzes and surveys from chat, then analyze the responses. Works with Claude, ChatGPT, Cursor, Devin Desktop and any MCP client that supports OAuth.
+
+The hosted server runs at `https://mcp.clipform.io`. This package is the local stdio version of the same tools.
 
 ## Install
 
@@ -9,7 +11,7 @@ There are two ways to connect: **remote** (recommended, uses your Clipform accou
 
 ### Remote (recommended)
 
-Use this if you have a Clipform account. Forms are created directly in your workspace and your plan tier applies (no 3-node cap on Pro).
+Sign in with your Clipform account (free to create). Forms are created directly in your workspace and your plan's limits apply.
 
 **Claude:** Customize → Connectors → find **Clipform** in the directory → Connect. Sign in to Clipform and pick the workspace to use.
 
@@ -117,7 +119,7 @@ Forms are created with a start node and end screen automatically - you just add 
 
 ## Links
 
-- [Clipform](https://clipform.io) - Create interactive video forms
+- [Clipform](https://clipform.io) - Video forms, quizzes and surveys
 - [Documentation](https://www.clipform.io/docs/api/mcp/) - Full guide with node types and more
 
 > Craft guides (`clipform://guides/*`, `clipform_get_guide`) are fetched from the Clipform API at runtime, so the server needs a reachable `API_URL` and valid `CLIPFORM_API_KEY` to serve them.
